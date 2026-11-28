@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0494-target-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0518-coin-change-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [0931-minimum-falling-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0931-minimum-falling-path-sum) |
 | [1043-partition-array-for-maximum-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1043-partition-array-for-maximum-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0454-4sum-ii) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
@@ -302,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Depth-First Search
 |  |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0572-subtree-of-another-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## DP on Trees
 |  |
@@ -470,4 +474,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 <!---LeetCode Topics End-->
