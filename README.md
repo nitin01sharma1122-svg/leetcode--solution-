@@ -130,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0226-invert-binary-tree) |
 | [0322-coin-change](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0322-coin-change) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Complete Knapsack
@@ -236,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0424-longest-repeating-character-replacement](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0424-longest-repeating-character-replacement) |
 | [0451-sort-characters-by-frequency](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0451-sort-characters-by-frequency) |
 | [0454-4sum-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0454-4sum-ii) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0889-construct-binary-tree-from-preorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0889-construct-binary-tree-from-preorder-and-postorder-traversal) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0475-heaters](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0475-heaters) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 ## Manacher
 |  |
 | ------- |
@@ -306,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -335,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 ## Binary Tree
@@ -366,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0572-subtree-of-another-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0637-average-of-levels-in-binary-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -481,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Divide and Conquer
