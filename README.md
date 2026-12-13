@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0904-fruit-into-baskets) |
 | [0931-minimum-falling-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0931-minimum-falling-path-sum) |
 | [0992-subarrays-with-k-different-integers](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0992-subarrays-with-k-different-integers) |
+| [1004-max-consecutive-ones-iii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1004-max-consecutive-ones-iii) |
 | [1043-partition-array-for-maximum-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1043-partition-array-for-maximum-sum) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1463-cherry-pickup-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1463-cherry-pickup-ii) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0410-split-array-largest-sum) |
 | [0475-heaters](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0475-heaters) |
 | [0713-subarray-product-less-than-k](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0713-subarray-product-less-than-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1004-max-consecutive-ones-iii) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |
@@ -473,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0304-range-sum-query-2d-immutable) |
 | [0410-split-array-largest-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0410-split-array-largest-sum) |
 | [0713-subarray-product-less-than-k](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0713-subarray-product-less-than-k) |
+| [1004-max-consecutive-ones-iii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1004-max-consecutive-ones-iii) |
 ## Sorting
 |  |
 | ------- |
@@ -489,6 +492,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0713-subarray-product-less-than-k](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0713-subarray-product-less-than-k) |
 | [0904-fruit-into-baskets](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0904-fruit-into-baskets) |
 | [0992-subarrays-with-k-different-integers](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0992-subarrays-with-k-different-integers) |
+| [1004-max-consecutive-ones-iii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1004-max-consecutive-ones-iii) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 ## Heap (Priority Queue)
 |  |
