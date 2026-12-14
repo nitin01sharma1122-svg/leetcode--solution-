@@ -14,7 +14,7 @@ class Solution {
                   }
         TreeNode root  = new TreeNode(preorder[preStart]);
           if(preStart == preEnd){
-               return root;
+                 return root;
           }
         int rootleft = preorder[preStart+1];
         int idx = map.get(rootleft);
@@ -26,7 +26,7 @@ class Solution {
                            preStart + size + 1, preEnd,
                            idx + 1, postEnd - 1);
 
-            return root;
+          return root;
 
     }
 }  
