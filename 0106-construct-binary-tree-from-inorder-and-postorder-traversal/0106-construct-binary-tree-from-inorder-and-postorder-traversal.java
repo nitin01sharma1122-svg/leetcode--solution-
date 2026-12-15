@@ -6,7 +6,7 @@ class Solution {
       for(int i=0; i<inorder.length; i++){
         map.put(inorder[i],i);
       }
-
+                                                                                                          
        postorderidx = postorder.length-1;
 
       return build(inorder,postorder,0,inorder.length-1);
