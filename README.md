@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0041-first-missing-positive) |
 | [0046-permutations](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0051-n-queens) |
+| [0056-merge-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -486,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0056-merge-intervals) |
 | [0349-intersection-of-two-arrays](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0435-non-overlapping-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0435-non-overlapping-intervals) |
@@ -557,4 +559,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
