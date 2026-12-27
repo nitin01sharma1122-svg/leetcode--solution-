@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1971-find-if-path-exists-in-graph) |
 ## Complete Knapsack
 |  |
 | ------- |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0662-maximum-width-of-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0662-maximum-width-of-binary-tree) |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1123-lowest-common-ancestor-of-deepest-leaves) |
 | [1373-maximum-sum-bst-in-binary-tree](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1373-maximum-sum-bst-in-binary-tree) |
+| [1971-find-if-path-exists-in-graph](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Tree
 |  |
 | ------- |
@@ -564,4 +566,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0056-merge-intervals) |
+## Union-Find
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1971-find-if-path-exists-in-graph) |
+## Graph Theory
+|  |
+| ------- |
+| [1971-find-if-path-exists-in-graph](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1971-find-if-path-exists-in-graph) |
 <!---LeetCode Topics End-->
