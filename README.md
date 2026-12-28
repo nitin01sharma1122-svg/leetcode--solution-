@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0057-insert-interval) |
+| [0064-minimum-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0064-minimum-path-sum) |
 | [0078-subsets](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0078-subsets) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0005-longest-palindromic-substring) |
 | [0044-wildcard-matching](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0053-maximum-subarray) |
+| [0064-minimum-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0072-edit-distance) |
 | [0115-distinct-subsequences](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0115-distinct-subsequences) |
@@ -98,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0064-minimum-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0064-minimum-path-sum) |
 | [0304-range-sum-query-2d-immutable](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0304-range-sum-query-2d-immutable) |
 | [0931-minimum-falling-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0931-minimum-falling-path-sum) |
 | [1463-cherry-pickup-ii](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/1463-cherry-pickup-ii) |
