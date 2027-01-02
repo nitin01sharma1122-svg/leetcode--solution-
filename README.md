@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0046-permutations](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0057-insert-interval) |
 | [0064-minimum-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0064-minimum-path-sum) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0005-longest-palindromic-substring) |
 | [0044-wildcard-matching](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0044-wildcard-matching) |
 | [0053-maximum-subarray](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0053-maximum-subarray) |
+| [0055-jump-game](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0055-jump-game) |
 | [0064-minimum-path-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0070-climbing-stairs) |
 | [0072-edit-distance](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0072-edit-distance) |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0011-container-with-most-water) |
 | [0044-wildcard-matching](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0044-wildcard-matching) |
+| [0055-jump-game](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0410-split-array-largest-sum) |
 | [0435-non-overlapping-intervals](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0435-non-overlapping-intervals) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/nitin01sharma1122-svg/leetcode--solution-/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
